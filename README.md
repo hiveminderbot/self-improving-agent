@@ -1,5 +1,7 @@
 # Self-Improving Agent
 
+[![Pattern A](https://img.shields.io/badge/Pattern-A-success)](PATTERN_A.md)
+
 Capture learnings, errors, and corrections to enable continuous improvement.
 
 ## Quick Start
